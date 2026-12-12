@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-phishing-spam-detector"
+version = "1.0.0"
+description = "AI phishing and spam detector from scratch: Naive Bayes and logistic regression over TF-IDF features, URL risk analysis with lookalike-domain detection, simulated header alignment checks, and explainable Safe/Suspicious/Phishing verdicts with per-feature evidence. Standard library only, fully offline, fictional data only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+phishguard = "phishguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
